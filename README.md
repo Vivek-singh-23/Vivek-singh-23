@@ -3,7 +3,7 @@
 <h2 align="center">I'm Vivek Singh Yadav</h2>
 
 <h3 align="center">
-Data Engineer Intern @ Sigmoid Analytics | Aspiring Software & Data Engineer | IIIT Jabalpur ECE '26
+Software Developer @ Sigmoid Analytics | Databricks Certified Data Engineer Associate | IIIT Jabalpur ECE '26
 </h3>
 
 <p align="center">
